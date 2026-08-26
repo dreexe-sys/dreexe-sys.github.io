@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dreexe2 | FC27 FUT Champions</title>
+<meta name="description" content="dreexe2 — FC27 FUT Champions">
+<style>
+:root{--bg:#030603;--panel:#071007;--green:#9cff00;--gold:#ffd52b;--muted:#aeb7aa}
+*{box-sizing:border-box}body{margin:0;color:#f5f7f2;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 15% 10%,rgba(117,255,0,.14),transparent 28%),radial-gradient(circle at 85% 75%,rgba(117,255,0,.09),transparent 30%),linear-gradient(135deg,#020402,#071007 55%,#020302);min-height:100vh}
+header{padding:24px 6%;display:flex;justify-content:space-between;align-items:center}.logo{font-size:28px;font-weight:900}.logo span,.kicker{color:var(--green)}nav a{color:#ddd;text-decoration:none;margin-left:22px;font-weight:700;font-size:14px}
+.hero{text-align:center;padding:60px 6% 45px}.kicker{font-weight:900;letter-spacing:4px;font-size:14px}h1{font-size:clamp(42px,7vw,84px);line-height:.9;margin:18px 0;text-transform:uppercase}h1 span{color:var(--green)}.hero p{max-width:720px;margin:auto;color:var(--muted);font-size:18px;line-height:1.6}
+.section{width:min(1180px,92%);margin:0 auto 65px}.title{text-align:center;font-size:34px;text-transform:uppercase;margin-bottom:28px}.title span{color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(10,20,10,.96),rgba(3,8,3,.98));border:1px solid #4cff00;border-radius:18px;padding:27px 22px;box-shadow:0 0 30px rgba(80,255,0,.08)}.card.gold{border-color:var(--gold)}.badge{color:var(--green);font-weight:900;letter-spacing:2px}.gold .badge,.gold h3{color:var(--gold)}h3{font-size:34px;margin:10px 0}.rank{font-size:48px;font-weight:1000}.price{font-size:40px;font-weight:1000;color:var(--green);margin:17px 0}.gold .price{color:var(--gold)}ul{padding-left:20px;line-height:1.7;color:#dce4d9;min-height:145px}
+button{border:0;border-radius:10px;padding:15px;width:100%;background:var(--green);color:#020402;font-weight:1000;font-size:16px;cursor:pointer}.gold button{background:var(--gold)}
+.promo{margin-top:20px;border:1px solid var(--green);border-radius:16px;padding:25px;text-align:center;background:rgba(117,255,0,.05)}.promo strong{font-size:25px;color:var(--green);display:block;margin:8px}.small{color:var(--muted);font-size:14px;line-height:1.5}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border:1px solid #253d22;border-radius:12px;padding:18px;background:#050905}.step b{color:var(--green);display:block;margin-bottom:7px}
+footer{text-align:center;border-top:1px solid #1b3018;padding:35px 6%;color:#8d9889}footer strong{color:var(--green);font-size:24px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:5;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.box{width:min(560px,100%);background:#071007;border:1px solid var(--green);border-radius:18px;padding:28px}.close{float:right;background:none;color:#fff;width:auto;padding:0;font-size:25px}.box label{display:block;color:#b9c3b5;margin:14px 0 6px}.box input{width:100%;padding:13px;border-radius:8px;border:1px solid #35532d;background:#020402;color:#fff}.total{font-size:28px;font-weight:900;color:var(--green);margin:18px 0}.err{color:#ff8585;font-size:13px;min-height:18px}.method{border:1px solid #294125;border-radius:10px;padding:13px;margin:8px 0;background:#050905}.method.off{opacity:.4}.notice{font-size:12px;color:#879184;line-height:1.5;margin-top:15px}
+@media(max-width:850px){.grid,.steps{grid-template-columns:1fr}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="logo">dreexe<span>2</span> / FC27</div><nav><a href="#rangi">RANGI</a><a href="#promocje">PROMOCJE</a><a href="#jak">JAK TO DZIAŁA</a></nav></header>
+<section class="hero"><div class="kicker">EA SPORTS FC27 • FUT CHAMPIONS</div><h1>Wybierz swoją <span>rangę</span></h1><p>Neonowy sklep dreexe2. Wybierz rangę, sprawdź rabat i prześlij zamówienie.</p></section>
+
+<section class="section" id="rangi"><h2 class="title">FUT Champions <span>— cennik</span></h2>
+<div class="grid">
+<article class="card"><div class="badge">RANGA I</div><h3>ELITE</h3><div class="rank">15–0</div><div class="price">350 zł</div><ul><li>15 zwycięstw / 0 porażek</li><li>Najwyższy poziom oferty</li><li>Możliwość użycia kodu</li></ul><button onclick="order('15–0',350)">WYBIERAM 15–0</button></article>
+<article class="card"><div class="badge">RANGA II</div><h3>PRO</h3><div class="rank">14–1 / 13–2</div><div class="price">300 zł</div><ul><li>Do wyboru 14–1 lub 13–2</li><li>Wysoki poziom wyniku</li><li>Możliwość użycia kodu</li></ul><button onclick="order('14–1 / 13–2',300)">WYBIERAM RANGĘ II</button></article>
+<article class="card gold"><div class="badge">RANGA III</div><h3>STANDARD</h3><div class="rank">12–3</div><div class="price">250 zł</div><ul><li>12 zwycięstw / 3 porażki</li><li>Najniższa cena</li><li>Możliwość użycia kodu</li></ul><button onclick="order('12–3',250)">WYBIERAM 12–3</button></article>
+</div>
+<div class="promo" id="promocje"><div class="kicker">PROMOCJE</div><strong>ZNAJDUJ KODY NA STREAMACH MAŁYCH TWÓRCÓW I ZGARNIJ NAWET DO 50% RABATU!</strong><div class="small">Dostępne kody wpiszesz przy składaniu zamówienia.</div></div>
+</section>
+
+<section class="section" id="jak"><h2 class="title">Jak to <span>działa?</span></h2><div class="steps">
+<div class="step"><b>01. Wybierz rangę</b>Wybierz interesujący Cię wynik.</div>
+<div class="step"><b>02. Kod rabatowy</b>Wpisz kod i zobacz cenę po rabacie.</div>
+<div class="step"><b>03. Metoda płatności</b>PaySafeCard jest dostępny. BLIK i szybki przelew są wyłączone.</div>
+<div class="step"><b>04. Zamówienie</b>Podaj kontakt i prześlij formularz.</div>
+</div></section>
+
+<section class="section"><div class="promo"><div class="kicker">KODY</div><strong>TICEKFC141 • DREEXETOPKAXBOX • DREEXETOP8HAJP • TTVDREEXEANDKORONA</strong><div class="small">Rabaty: 5% • 10% • 10% • 15%</div></div></section>
+<footer><strong>dreexe2</strong><br>FC27 • FUT Champions • 2026</footer>
+
+<div class="modal" id="modal"><div class="box"><button class="close" onclick="closeModal()">×</button><h2>Zamówienie</h2><p id="chosen" style="color:#9cff00;font-weight:900"></p>
+<label>Kontakt (e-mail / Discord)</label><input id="contact" placeholder="np. Discord lub e-mail">
+<label>Kod promocyjny</label><input id="code" oninput="calc()" placeholder="Wpisz kod">
+<div class="err" id="err"></div><div class="total">Do zapłaty: <span id="total"></span> zł</div>
+<div class="method">● PaySafeCard — dostępny</div><div class="method off">● BLIK — chwilowo niedostępny</div><div class="method off">● Szybki przelew — chwilowo niedostępny</div>
+<button onclick="sendOrder()">WYŚLIJ ZAMÓWIENIE</button>
+<div class="notice">Ta wersja GitHub Pages jest statyczna. Formularz przygotowuje wiadomość e-mail do wysłania w aplikacji pocztowej. Nie wpisuj PIN-u PaySafeCard na stronie.</div>
+</div></div>
+
+<script>
+const codes={TICEKFC141:5,DREEXETOPKAXBOX:10,DREEXETOP8HAJP:10,TTVDREEXEANDKORONA:15};
+let name="",base=0;
+function order(n,p){name=n;base=p;document.getElementById('chosen').textContent=n+' — cena bazowa '+p+' zł';document.getElementById('modal').classList.add('open');calc()}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function calc(){let c=document.getElementById('code').value.trim().toUpperCase(),d=codes[c]||0;document.getElementById('err').textContent=c&&!codes[c]?'Nieprawidłowy kod promocyjny.':'';document.getElementById('total').textContent=(base*(1-d/100)).toFixed(2)}
+function sendOrder(){
+ let contact=document.getElementById('contact').value.trim(),c=document.getElementById('code').value.trim().toUpperCase();
+ if(!contact){alert('Podaj kontakt.');return} if(c&&!codes[c]){alert('Nieprawidłowy kod.');return}
+ let d=codes[c]||0,price=(base*(1-d/100)).toFixed(2);
+ let subject=encodeURIComponent('Zamówienie FC27 — '+name);
+ let body=encodeURIComponent('NOWE ZAMÓWIENIE\\n\\nRanga: '+name+'\\nCena bazowa: '+base+' zł\\nKod: '+(c||'brak')+'\\nRabat: '+d+'%\\nCena końcowa: '+price+' zł\\nMetoda: PaySafeCard\\nKontakt klienta: '+contact+'\\n\\nPIN PaySafeCard nie jest przesyłany przez formularz.');
+ window.location.href='mailto:brawlmail0102@gmail.com?subject='+subject+'&body='+body;
+}
+</script>
+</body>
+</html>
